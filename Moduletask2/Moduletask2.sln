@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Moduletask2", "Moduletask2\Moduletask2.csproj", "{04105699-8E28-44D3-B4B1-4430D39A1B56}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{04105699-8E28-44D3-B4B1-4430D39A1B56}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{04105699-8E28-44D3-B4B1-4430D39A1B56}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{04105699-8E28-44D3-B4B1-4430D39A1B56}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{04105699-8E28-44D3-B4B1-4430D39A1B56}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {33B341E9-6400-4727-B4A6-ECE1CDC1DFED}
+	EndGlobalSection
+EndGlobal
